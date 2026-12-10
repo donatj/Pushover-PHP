@@ -33,7 +33,7 @@
 		"corpus/php-cs-fixer-config": "=0.1.1",
 		"friendsofphp/php-cs-fixer": "=3.95.33",
 		"donatj/drop": "^1.1",
-		"phpstan/phpstan": "=2.3.7"
+		"phpstan/phpstan": "=2.4.0"
 	},
 	"config": {
 		"allow-plugins": {
